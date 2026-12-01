@@ -41,3 +41,7 @@ User / Telemetry Trigger
 - `lambda_action_group.py` — Scoped AWS Lambda handler enforcing hard \$50/hr and production-zone caps in code
 - `adversarial_tests.py` — 6 adversarial prompt tests (including prompt injection, privilege escalation, and secret exfiltration)
 - `SUBMISSION.md` — Ready-to-paste text for the AWS Builder Center hackathon form
+
+## Live Demo
+
+![Cloud-GPU Cost & Quota Guardian Live Demo](demo_screenshot.png)
