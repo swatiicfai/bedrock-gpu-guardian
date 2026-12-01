@@ -44,4 +44,6 @@ User / Telemetry Trigger
 
 ## Live Demo
 
+- **Live Endpoint:** https://bedrock-gpu-guardian.onrender.com
+
 ![Cloud-GPU Cost & Quota Guardian Live Demo](demo_screenshot.png)
